@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f7faf6">
+  <meta name="description" content="顺搭校园跑腿 App 的产品与运营作品集，展示 AI 顺路推荐、App 界面、学生保障和旗山校区试点方案。">
+  <title>顺搭｜校园跑腿 App 产品运营作品集</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./main.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="header">
+    <div class="wrap bar">
+      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">顺</span><span>顺搭</span></a>
+      <nav aria-label="案例章节">
+        <a href="#project">项目背景</a><a href="#app-home" data-gallery-link>App 界面</a><a href="#ai">AI 功能</a><a href="#student">学生保障</a><a href="#pilot">校园试点</a>
+      </nav>
+      <div class="header-tools">
+        <button type="button" class="sound-toggle" id="sound-toggle" aria-pressed="false" aria-label="网页声音" title="控制背景音乐和提示音"><span aria-hidden="true">♫</span><span id="sound-label">开启声音</span></button>
+        <a class="header-cta" href="#roadmap">实施路线</a>
+      </div>
+    </div>
+  </header>
+  <audio id="campus-music" preload="none" loop src="./assets/campus-piano.wav"></audio>
+  <audio id="campus-bell" preload="none" src="./assets/campus-bell.wav"></audio>
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="title">
+      <div class="hero-text">
+        <p class="eyebrow"><span></span> 产品策划与运营案例</p>
+        <h1 id="title">顺搭 · 校园跑腿 App</h1>
+        <p class="lede"><span>学生发布校园跑腿需求，服务者自主接单。</span><span><strong>AI 根据校园行程推荐顺路订单</strong>，接单前就能看清预计多花多久。</span></p>
+        <dl class="hero-meta"><div><dt>首期拟试点</dt><dd>福建师范大学旗山校区</dd></div><div><dt>项目阶段</dt><dd>产品与运营方案</dd></div></dl>
+      </div>
+      <figure class="hero-art">
+        <div class="track" aria-hidden="true"></div>
+        <div class="art-caption"><span aria-hidden="true"></span> 校园服务场景</div>
+        <img src="./assets/handoff.webp" width="788" height="718" alt="服务者在校园交付包裹的插画" fetchpriority="high">
+        <figcaption><span>快递代取</span><span>餐食代拿</span><span>行李搬运</span><span>其他跑腿</span></figcaption>
+      </figure>
+    </section>
+
+    <section id="project" class="section project wrap" aria-labelledby="project-title">
+      <div class="section-heading">
+        <p class="eyebrow"><span class="story-route" aria-hidden="true"></span>项目背景与设计理念</p>
+        <h2 id="project-title">为什么做顺搭？</h2>
+      </div>
+      <div class="project-story">
+        <article><p class="eyebrow">项目背景</p><h3>校园配送供不应求，交付也容易出错</h3><p>需求集中的时候，校园跑腿的服务供给跟不上，学生可能等很久才有人接单。取件和交付流程不够清楚时，还容易出现送错、漏件，以及身份与物品交接的安全问题。</p></article>
+        <article><p class="eyebrow">设计理念</p><h3>把流程做清楚，让更多人能顺路参与</h3><p>用 App 统一记录需求、报价、取件、送达和售后，让每一步都有明确的信息和责任。AI 根据校园行程推荐顺路订单，并显示额外耗时，让原本就在校园出行的人也能判断自己是否方便接单。</p></article>
+      </div>
+    </section>
+
+    <section id="mechanism" class="section wrap">
+      <div class="section-heading">
+        <p class="eyebrow"><span class="story-route" aria-hidden="true"></span>App 界面</p>
+        <h2>四个主界面</h2>
+        <p>左右滑动，或点击界面名称查看完整手机界面。</p>
+      </div>
+      <div class="gallery" id="app-gallery">
+        <div class="gallery-controls">
+          <nav class="gallery-links" aria-label="选择 App 界面"><a href="#app-home" data-gallery-link aria-current="true">首页</a><a href="#app-publish" data-gallery-link>发布</a><a href="#app-orders" data-gallery-link>订单</a><a href="#app-profile" data-gallery-link>我的</a></nav>
+          <div class="gallery-arrows"><button type="button" data-gallery-step="-1" aria-label="上一个界面" disabled>‹</button><button type="button" data-gallery-step="1" aria-label="下一个界面">›</button></div>
+        </div>
+        <p id="gallery-current" class="sr" aria-live="polite">第 1 个界面，共 4 个。首页。</p>
+        <div class="gallery-track" tabindex="0" role="region" aria-label="四个 App 界面，可左右滑动">
+          <article id="app-home" class="app-slide">
+            <div class="app-slide-copy"><p class="eyebrow">底部导航 · 首页</p><h3>浏览校园服务</h3><p>首页提供服务分类、正在进行的订单，以及服务者的 AI 顺路接单入口。</p></div>
+            <div class="phone gallery-phone" role="group" aria-label="首页完整手机界面">
+              <div class="phone-screen">
+                <div class="app-status" aria-hidden="true"><span>09:41</span><span class="app-camera"></span><span>● ▰</span></div>
+                <div class="app-content"><div class="phone-heading"><h4>首页</h4><span>界面示意</span></div><p class="app-greeting">今天需要什么帮忙？</p><div class="app-categories"><span>快递代取</span><span>餐食代拿</span><span>行李搬运</span><span>其他跑腿</span></div><div class="app-order"><strong>进行中的订单</strong><small>快递代取 · 桂苑驿站至教学楼</small></div><a class="mini-action secondary" href="#recommendation">AI 顺路接单</a></div>
+                <nav class="app-tabbar" aria-label="首页底部导航"><a href="#app-home" data-gallery-link aria-current="page"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d='m3 10 9-7 9 7v10H3z M9 20v-6h6v6'/></svg><span>首页</span></a><a href="#app-publish" data-gallery-link><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><rect x='4' y='4' width='16' height='16' rx='4'/><path d='M12 8v8M8 12h8'/></svg><span>发布</span></a><a href="#app-orders" data-gallery-link><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><rect x='5' y='3' width='14' height='18' rx='3'/><path d='M9 9h6M9 13h6M9 17h4'/></svg><span>订单</span></a><a href="#app-profile" data-gallery-link><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><circle cx='12' cy='8' r='3'/><path d='M5 20v-1a6 6 0 0 1 6-6h2a6 6 0 0 1 6 6v1'/></svg><span>我的</span></a></nav>
+                <div class="app-home-indicator" aria-hidden="true"></div>
+              </div>
+            </div>
+          </article>
+          <article id="app-publish" class="app-slide">
+            <div class="app-slide-copy"><p class="eyebrow">底部导航 · 发布</p><h3>填写并发布跑腿需求</h3><p>学生可以填写取送地点和期望时间，也可以从聊天截图或文字整理需求。</p></div>
+            <div class="phone gallery-phone" role="group" aria-label="发布完整手机界面">
+              <div class="phone-screen">
+                <div class="app-status" aria-hidden="true"><span>09:41</span><span class="app-camera"></span><span>● ▰</span></div>
+                <div class="app-content"><div class="phone-heading"><h4>发布</h4><span>界面示意</span></div><div class="mini-service"><img src="./assets/route-parcel.webp" width="44" height="44" alt="" loading="lazy"><div><strong>快递代取</strong><small>填写取送信息</small></div></div><dl class="ui-fields"><div><dt>取件</dt><dd>桂苑快递驿站</dd></div><div><dt>送达</dt><dd>教学楼附近</dd></div><div><dt>期望送达</dt><dd>16:10 前</dd></div></dl><a class="mini-action secondary" href="#order-import">截图或文字导单</a></div>
+                <nav class="app-tabbar" aria-label="发布底部导航"><a href="#app-home" data-gallery-link><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d='m3 10 9-7 9 7v10H3z M9 20v-6h6v6'/></svg><span>首页</span></a><a href="#app-publish" data-gallery-link aria-current="page"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><rect x='4' y='4' width='16' height='16' rx='4'/><path d='M12 8v8M8 12h8'/></svg><span>发布</span></a><a href="#app-orders" data-gallery-link><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><rect x='5' y='3' width='14' height='18' rx='3'/><path d='M9 9h6M9 13h6M9 17h4'/></svg><span>订单</span></a><a href="#app-profile" data-gallery-link><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><circle cx='12' cy='8' r='3'/><path d='M5 20v-1a6 6 0 0 1 6-6h2a6 6 0 0 1 6 6v1'/></svg><span>我的</span></a></nav>
+                <div class="app-home-indicator" aria-hidden="true"></div>
+              </div>
+            </div>
+          </article>
+          <article id="app-orders" class="app-slide">
+            <div class="app-slide-copy"><p class="eyebrow">底部导航 · 订单</p><h3>跟进报价、配送和售后</h3><p>学生在订单页确认费用、跟进配送，送达后可以查看评价和售后入口。</p></div>
+            <div class="phone gallery-phone" role="group" aria-label="订单完整手机界面">
+              <div class="phone-screen">
+                <div class="app-status" aria-hidden="true"><span>09:41</span><span class="app-camera"></span><span>● ▰</span></div>
+                <div class="app-content"><div class="phone-heading"><h4>订单</h4><span>界面示意</span></div><div class="app-order"><strong>快递代取 <small>配送中</small></strong><small>桂苑快递驿站至教学楼附近</small></div><details class="ui-details"><summary>查看报价 ¥5.00</summary><p>代取服务费 ¥5.00，附加费用 ¥0.00。</p></details><a class="mini-action secondary" href="#tracking">查看配送详情</a><a class="app-inline" href="#aftercare">评价与售后</a></div>
+                <nav class="app-tabbar" aria-label="订单底部导航"><a href="#app-home" data-gallery-link><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d='m3 10 9-7 9 7v10H3z M9 20v-6h6v6'/></svg><span>首页</span></a><a href="#app-publish" data-gallery-link><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><rect x='4' y='4' width='16' height='16' rx='4'/><path d='M12 8v8M8 12h8'/></svg><span>发布</span></a><a href="#app-orders" data-gallery-link aria-current="page"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><rect x='5' y='3' width='14' height='18' rx='3'/><path d='M9 9h6M9 13h6M9 17h4'/></svg><span>订单</span></a><a href="#app-profile" data-gallery-link><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><circle cx='12' cy='8' r='3'/><path d='M5 20v-1a6 6 0 0 1 6-6h2a6 6 0 0 1 6 6v1'/></svg><span>我的</span></a></nav>
+                <div class="app-home-indicator" aria-hidden="true"></div>
+              </div>
+            </div>
+          </article>
+          <article id="app-profile" class="app-slide">
+            <div class="app-slide-copy"><p class="eyebrow">底部导航 · 我的</p><h3>管理资料和服务设置</h3><p>在「我的」查看身份认证状态，并管理服务范围和接单偏好。</p></div>
+            <div class="phone gallery-phone" role="group" aria-label="我的完整手机界面">
+              <div class="phone-screen">
+                <div class="app-status" aria-hidden="true"><span>09:41</span><span class="app-camera"></span><span>● ▰</span></div>
+                <div class="app-content"><div class="phone-heading"><h4>我的</h4><span>界面示意</span></div><div class="mini-service"><span class="sample-avatar" aria-hidden="true">林</span><div><strong>小林</strong><small>示例账户 · 身份已核验</small></div></div><dl class="ui-fields"><div><dt>个人资料</dt><dd>小林</dd></div><div><dt>身份认证</dt><dd>已核验</dd></div><div><dt>服务范围</dt><dd>桂苑 · 教学楼</dd></div><div><dt>接单偏好</dt><dd>快递代取、餐食代拿</dd></div></dl></div>
+                <nav class="app-tabbar" aria-label="我的底部导航"><a href="#app-home" data-gallery-link><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d='m3 10 9-7 9 7v10H3z M9 20v-6h6v6'/></svg><span>首页</span></a><a href="#app-publish" data-gallery-link><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><rect x='4' y='4' width='16' height='16' rx='4'/><path d='M12 8v8M8 12h8'/></svg><span>发布</span></a><a href="#app-orders" data-gallery-link><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><rect x='5' y='3' width='14' height='18' rx='3'/><path d='M9 9h6M9 13h6M9 17h4'/></svg><span>订单</span></a><a href="#app-profile" data-gallery-link aria-current="page"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><circle cx='12' cy='8' r='3'/><path d='M5 20v-1a6 6 0 0 1 6-6h2a6 6 0 0 1 6 6v1'/></svg><span>我的</span></a></nav>
+                <div class="app-home-indicator" aria-hidden="true"></div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="ai" class="section wrap">
+      <div class="section-heading"><p class="eyebrow"><span class="story-route" aria-hidden="true"></span>AI 功能</p><h2>识别行程，也识别订单</h2></div>
+      <nav class="step-links" aria-label="AI 功能目录"><a href="#voice-route">语音识别路线</a><a href="#recommendation">AI 顺路推荐</a><a href="#order-import">AI 识别订单</a></nav>
+      <article class="showcase" id="voice-route">
+        <div class="stage-copy"><p class="eyebrow">AI 功能 01</p><h3>语音识别路线</h3><p>说出从哪出发、路过哪里、最后去哪。App 将一句话整理成可核对的路线信息。</p><p class="stage-note">内置示例音频与模拟识别结果。</p></div>
+        <div class="example-card" role="group" aria-label="语音路线识别示例">
+          <div class="phone-screen">
+            <div class="phone-heading"><h4>语音行程</h4><span>模拟识别</span></div>
+            <audio id="voice-example" preload="none" src="./assets/route-voice.wav"></audio>
+            <button class="mini-action" type="button" id="play-voice">播放示例语音</button>
+            <p class="transcript">示例转写<br>我从桂苑出发，经过快递驿站，最后到教学楼。</p>
+            <div id="voice-output" class="ui-result" role="status" aria-atomic="true">等待播放示例。</div>
+            <dl class="ui-fields" id="voice-fields" hidden>
+              <div><dt>出发点</dt><dd>桂苑</dd></div><div><dt>途经点</dt><dd>快递驿站</dd></div><div><dt>到达点</dt><dd>教学楼</dd></div>
+            </dl>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section id="recommendation" class="feature">
+      <div class="wrap">
+        <div class="simulation">
+          <div class="section-heading recommendation-intro">
+            <p class="eyebrow">AI 功能 02</p>
+            <h2>去上课路上，哪一单值得顺手接？</h2>
+            <p>试着换一个出发地点，或把可用时间缩短到 15 分钟。看看哪笔订单还来得及，以及它会多花多少时间。</p>
+            <dl class="recommendation-logic">
+              <div><dt>先看能否准时到</dt><dd>把原行程和接单的额外耗时加起来，筛掉会超时的订单。</dd></div>
+              <div><dt>再比较绕路耗时</dt><dd>优先推荐多花时间最少的一笔，附上预估收益和选择理由。</dd></div>
+            </dl>
+            <p class="recommendation-note">规划中的交互演示。时间与金额均为模拟数据，是否接单由服务者决定。</p>
+          </div>
+          <div class="phone" role="group" aria-label="顺路接单手机界面示例">
+            <div class="phone-screen">
+              <div class="phone-heading"><h3>顺路接单</h3><span>模拟示例</span></div>
+              <form id="route-controls" class="route-controls">
+                <fieldset><legend>出发地点</legend>
+                  <label><input type="radio" name="origin" value="gui" checked><span>桂苑</span></label>
+                  <label><input type="radio" name="origin" value="west"><span>西门</span></label>
+                </fieldset>
+                <fieldset><legend>可用时间</legend>
+                  <label><input type="radio" name="minutes" value="15"><span>15 分钟</span></label>
+                  <label><input type="radio" name="minutes" value="30" checked><span>30 分钟</span></label>
+                </fieldset>
+              </form>
+              <div class="trip" aria-label="行程"><span id="trip-origin">桂苑</span><span class="trip-line" aria-hidden="true"></span><span>教学楼</span><small id="trip-time">原行程 15 分钟</small></div>
+              <div class="route-result" id="route-result" role="status" aria-atomic="true">
+                <strong id="route-recommendation">推荐快递代取</strong>
+                <p id="route-summary">预计总耗时 21 分钟，剩余 9 分钟。</p>
+              </div>
+              <h4 class="orders-title">候选订单</h4>
+              <ul class="candidate-orders">
+                <li class="candidate" data-order="parcel" data-result="recommended">
+                  <img src="./assets/route-parcel.webp" width="96" height="96" alt="" loading="lazy">
+                  <div class="candidate-info">
+                    <div class="candidate-heading"><strong>快递代取</strong><span class="candidate-state">推荐</span></div>
+                    <p class="candidate-meta"><span>预估收益 <b>¥5</b></span><span>额外耗时 <b class="candidate-delay">+6 分钟</b></span></p>
+                    <p class="candidate-reason">绕路比另一单少，完成后还剩 9 分钟。</p>
+                  </div>
+                </li>
+                <li class="candidate" data-order="meal" data-result="available">
+                  <img src="./assets/route-meal.webp" width="96" height="96" alt="" loading="lazy">
+                  <div class="candidate-info">
+                    <div class="candidate-heading"><strong>餐食代拿</strong><span class="candidate-state">可接</span></div>
+                    <p class="candidate-meta"><span>预估收益 <b>¥4</b></span><span>额外耗时 <b class="candidate-delay">+12 分钟</b></span></p>
+                    <p class="candidate-reason">时间够用，但比推荐订单多绕 6 分钟。</p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="order-import" class="section wrap">
+      <article class="showcase">
+        <div class="stage-copy"><p class="eyebrow">AI 功能 03</p><h3>截图或文字，整理成订单</h3><p>切换同一条聊天需求的两种来源。App 提取关键信息，学生检查后再确认生成订单。</p><p class="stage-note">聊天和生成的订单均为模拟示例。</p></div>
+        <div class="example-card" role="group" aria-label="订单识别界面">
+          <div class="phone-screen">
+            <div class="phone-heading"><h4>AI 识别订单</h4><span>模拟示例</span></div>
+            <fieldset class="ui-options" id="import-source"><legend>选择示例来源</legend>
+              <label><input type="radio" name="import-source" value="image" checked><span>聊天截图</span></label>
+              <label><input type="radio" name="import-source" value="text"><span>聊天文字</span></label>
+            </fieldset>
+            <img id="sample-chat" class="sample-chat" src="./assets/order-chat.webp" width="540" height="230" alt="聊天截图示例：帮我从桂苑快递驿站取快递，送到教学楼附近，16:10 前送到。" loading="lazy">
+            <blockquote id="sample-text" class="sample-text" hidden>帮我从桂苑快递驿站取快递，送到教学楼附近，16:10 前送到。</blockquote>
+            <button id="identify-order" class="mini-action" type="button">识别订单</button>
+            <div id="import-status" class="ui-result" role="status" aria-atomic="true">等待识别。</div>
+            <dl id="order-fields" class="ui-fields" hidden>
+              <div><dt>服务类型</dt><dd>快递代取</dd></div><div><dt>取件地点</dt><dd>桂苑快递驿站</dd></div><div><dt>送达地点</dt><dd>教学楼附近</dd></div><div><dt>送达要求</dt><dd>16:10 前</dd></div>
+            </dl>
+            <button id="generate-order" class="mini-action" type="button" hidden>确认生成</button>
+            <div id="generated-order" class="mini-service" hidden><img src="./assets/route-parcel.webp" width="44" height="44" alt="" loading="lazy"><div><strong>快递代取 · 模拟订单</strong><small>桂苑快递驿站 → 教学楼附近 · 16:10 前</small></div></div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section id="student" class="trust" aria-labelledby="trust-title">
+      <div class="wrap">
+        <div class="section-heading"><p class="eyebrow"><span class="story-route" aria-hidden="true"></span>学生保障</p><h2 id="trust-title">下单前能核对，配送中能跟进，遇到问题有记录</h2></div>
+        <nav class="step-links" aria-label="学生保障步骤"><a href="#verification">下单前核验</a><a href="#tracking">配送地图</a><a href="#aftercare">售后与信用</a></nav>
+        <article class="showcase" id="verification">
+          <div class="stage-copy"><p class="eyebrow">01 / 下单前</p><h3>先核对服务者与报价</h3><p>学生可以查看服务者是否完成身份核验、能在哪里提供服务，以及这笔订单怎么收费。新增费用须经学生同意。</p></div>
+          <div class="example-card" role="group" aria-label="服务者核验界面">
+            <div class="phone-screen">
+              <div class="phone-heading"><h4>服务者信息</h4><span>示例资料</span></div>
+              <div class="mini-service"><span class="sample-avatar" aria-hidden="true">林</span><div><strong>小林 · 个人跑腿员</strong><small>身份已核验</small></div></div>
+              <dl class="ui-fields"><div><dt>服务范围</dt><dd>桂苑 · 教学楼</dd></div><div><dt>订单报价</dt><dd>¥5.00</dd></div></dl>
+              <details class="ui-details"><summary>查看费用明细</summary><dl class="ui-fields"><div><dt>快递代取服务费</dt><dd>¥5.00</dd></div><div><dt>附加费用</dt><dd>¥0.00</dd></div></dl></details>
+            </div>
+          </div>
+        </article>
+        <article class="showcase" id="tracking">
+          <div class="stage-copy"><p class="eyebrow">02 / 配送中</p><h3>在地图上跟进配送进度</h3><p>切换待取件、配送中和已送达，查看配送点位和预计送达时间的变化。</p><p class="stage-note">地图和位置为模拟。实际 App 需获得服务者的位置授权，订单结束后停止共享。</p></div>
+          <div class="example-card" role="group" aria-label="配送地图界面">
+            <div class="phone-screen">
+              <div class="phone-heading"><h4>配送跟踪</h4><span>模拟位置</span></div>
+              <fieldset class="ui-options tracking-options" id="tracking-controls"><legend>切换配送状态</legend>
+                <label><input type="radio" name="tracking" value="pickup" checked><span>待取件</span></label>
+                <label><input type="radio" name="tracking" value="enroute"><span>配送中</span></label>
+                <label><input type="radio" name="tracking" value="delivered"><span>已送达</span></label>
+              </fieldset>
+              <figure class="tracking-map" data-step="pickup" aria-label="校园示意图：快递驿站经校园步道到教学楼">
+                <span class="map-block map-dorm">桂苑</span><span class="map-block map-park">绿地</span>
+                <span class="map-block map-station">快递驿站</span><span class="map-block map-classroom">教学楼</span>
+                <span class="map-path" aria-hidden="true"></span><span class="map-pin" aria-hidden="true"></span>
+              </figure>
+              <div class="ui-result" id="tracking-result" role="status" aria-atomic="true">
+                <strong id="tracking-state">待取件</strong><p id="tracking-eta">位于快递驿站，预计 16:06 送达。</p>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="showcase" id="aftercare">
+          <div class="stage-copy"><p class="eyebrow">03 / 送达后</p><h3>送错地点，学生可以怎么处理？</h3><p>以一笔送错楼栋的订单为例，学生提交凭证后，可以跟进受理和复核。复核确认服务者有责任且仍未妥善处理时，扣信用并降低下一次接单的推荐优先级。</p><p class="stage-note">售后状态和信用处理均为模拟。</p></div>
+          <div class="example-card" role="group" aria-label="售后与信用界面">
+            <div class="phone-screen">
+              <div class="phone-heading"><h4>订单售后</h4><span>送错地点</span></div>
+              <dl class="ui-fields"><div><dt>订单要求</dt><dd>送至教学楼附近</dd></div><div><dt>示例凭证</dt><dd>交付照片与订单地点</dd></div></dl>
+              <div class="ui-result" role="status" aria-atomic="true"><strong id="case-state">等待提交</strong><p id="case-detail">核对订单与凭证后，可提交模拟售后。</p></div>
+              <button id="case-next" class="mini-action" type="button">提交示例凭证</button>
+              <button id="case-appeal" class="mini-action secondary" type="button" hidden>服务者申请复核</button>
+              <button id="case-reset" class="mini-action secondary" type="button" hidden>重新演示</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="pilot" class="section wrap">
+      <div class="section-heading"><p class="eyebrow">校园试点</p><h2>先把供给做起来，再邀请学生</h2><p>以福建师范大学旗山校区为首期拟试点。先在宿舍、驿站与食堂场景核对供给覆盖和服务质量，再逐步扩大需求侧推广。</p></div>
+      <div class="pilot-layout">
+        <ol class="timeline">
+          <li><span>第 1 周</span><div><h3>访谈与摸底</h3><p>访谈学生、跑腿员与商家，记录高频需求和现有接单方式。</p></div></li>
+          <li><span>第 2 周</span><div><h3>招募服务者</h3><p>先邀请已有接单经验的个人、团队和校园商家。</p></div></li>
+          <li><span>第 3 周</span><div><h3>验证导单与计价</h3><p>记录订单整理耗时、人工修正和报价确认问题。</p></div></li>
+          <li><span>第 4 周</span><div><h3>验证交付与售后</h3><p>走查取件、送达与异常申诉，核对责任及处理记录。</p></div></li>
+          <li><span>第 5 周</span><div><h3>邀请学生试用</h3><p>在已有供给覆盖的区域邀请学生发布需求。</p></div></li>
+          <li><span>第 6 周</span><div><h3>复盘试点</h3><p>结合订单、留存与投诉，判断下一轮要优化的环节。</p></div></li>
+        </ol>
+        <aside class="measure"><img src="./assets/cart.webp" width="79" height="82" alt="" loading="lazy"><p class="eyebrow">核心指标</p><h3>每周成功完成的校园跑腿订单数</h3><p>配合匹配时间、订单完成率和投诉率，定位问题出在接单、交付还是售后。</p><p class="example-note">六周安排与各项指标为试点计划。</p></aside>
+      </div>
+    </section>
+
+    <section id="roadmap" class="section wrap">
+      <div class="section-heading"><p class="eyebrow">实施路线</p><h2>先验证交易闭环，再扩展服务范围</h2></div>
+      <div class="roadmap">
+        <article><p>旗山试点</p><h3>验证需求与履约</h3><p>从高频快递、餐食和搬运场景切入，重点观察自主接单、报价确认与交付。</p></article>
+        <article><p>交易验证</p><h3>完善双端能力</h3><p>验证学生发布、服务者接单、订单进度、信用评价与售后处理的完整流程。</p></article>
+        <article><p>后续扩展</p><h3>验证推荐与商业化</h3><p>用真实订单评估顺路推荐效果，再比较交易服务费、会员与团队工具的付费意愿。</p></article>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="wrap bar"><a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">顺</span><span>顺搭</span></a><p>校园跑腿 App · 产品策划与运营作品集</p><a href="#top">回到顶部</a></div></footer>
+</body>
+</html>
